@@ -1,1 +1,0 @@
-(C)2015 Citringo All right reserved.
